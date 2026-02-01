@@ -1,0 +1,16 @@
+Package: HPAdownloader
+Title: HPA免疫组化图谱下载工具（简洁描述包的功能）
+Version: 0.1.0（版本号，首次发布用0.1.0）
+Authors@R: person("陈学曜", "924921883@qq.com", role = c("aut", "cre"))
+Description: 基于Shiny开发的交互式工具，用于下载Human Protein Atlas (HPA) 数据库的免疫组化图谱数据和图片，支持基因ID转换、抗体筛选、自定义列下载等功能。
+License: MIT（选择开源协议，MIT最宽松，适合工具类包）
+Encoding: UTF-8
+LazyData: true
+Imports:
+  shiny,
+  clusterProfiler,
+  org.Hs.eg.db,
+  HPAanalyze
+Suggests:
+  devtools,
+  roxygen2

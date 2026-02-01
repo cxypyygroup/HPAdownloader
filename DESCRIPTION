@@ -1,9 +1,9 @@
 Package: HPAdownloader
-Title: HPA Immunohistochemistry Atlas Download Tool  # 纯英文，避免中文
-Version: 0.1.0  # 必须是x.y.z格式，纯数字+点，无其他字符
-Authors@R: person("Your Name", email = "your-email@xxx.com", role = c("aut", "cre"))  # cre=维护者，必须有
+Title: HPA Immunohistochemistry Atlas Download Tool 
+Version: 0.1.0  
+Authors@R: person("cxypyygroup", email = "924921883@qq.com", role = c("aut", "cre")) 
 Description: A Shiny-based tool for downloading immunohistochemistry atlas data and images from the Human Protein Atlas (HPA) database.  # 纯英文
-License: MIT  # 纯ASCII，如MIT/GPL-3，避免中文
+License: MIT 
 Encoding: UTF-8
 LazyData: true
 Imports:
